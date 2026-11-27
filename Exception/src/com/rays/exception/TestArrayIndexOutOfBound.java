@@ -17,3 +17,6 @@ public class TestArrayIndexOutOfBound {
 	}
 
 }
+
+//Output:
+//	java.lang.ArrayIndexOutOfBoundsException: Index 7 out of bounds for length 6

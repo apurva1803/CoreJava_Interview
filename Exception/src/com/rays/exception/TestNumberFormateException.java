@@ -10,7 +10,11 @@ public class TestNumberFormateException {
 			System.out.println(Integer.parseInt(str));
 		} catch (NumberFormatException e) {
 			//System.out.println(e.getMessage());
-			e.printStackTrace();
+			//e.printStackTrace();
+			System.out.println(e);
 		}
 	}
 }
+
+//Output:
+//	java.lang.NumberFormatException: For input string: "Apurva123"

@@ -1,4 +1,4 @@
-package com.rays.exception;
+package com.rays.custom;
 
 public class TestLoginException {
 

@@ -17,3 +17,7 @@ public class TestArithmeticException {
 		}
 	}
 }
+//
+//Output:
+//	java.lang.ArithmeticException: / by zero = 0 se divide karne ka valid mathematical result nahi hota, isliye exception aati hai
+//	Exception aye ya naa aye me chalunga 
