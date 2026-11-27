@@ -26,3 +26,9 @@ public class TestTryCatchInsideFinally {
 		}
 	}
 }
+
+//Output:
+//	try
+//	inside finally try
+//	inside finally catch
+//	finally end

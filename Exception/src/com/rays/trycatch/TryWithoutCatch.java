@@ -12,3 +12,7 @@ public class TryWithoutCatch {
 	}
 
 }
+
+//Output:
+//	Hello
+//	Finally
