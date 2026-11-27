@@ -26,3 +26,8 @@ public class TryWithMultiCatch {
 		}
 	}
 }
+
+//Output:
+//	Exception in thread "main" finally
+//	java.lang.ArithmeticException: / by zero
+//		at com.rays.trycatch.TryWithMultiCatch.main(TryWithMultiCatch.java:12)
