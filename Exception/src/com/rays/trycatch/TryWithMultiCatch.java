@@ -18,7 +18,13 @@ public class TryWithMultiCatch {
 			System.out.println(e);
 			//System.out.println(e.getMessage());
 			
-		} catch (StringIndexOutOfBoundsException e) {
+		}catch (ArithmeticException e) {
+			
+			System.out.println(e);
+			//System.out.println(e.getMessage());
+			
+		}
+		catch (StringIndexOutOfBoundsException e) {
 			System.out.println(e);
 			
 		}finally {
@@ -28,6 +34,5 @@ public class TryWithMultiCatch {
 }
 
 //Output:
-//	Exception in thread "main" finally
-//	java.lang.ArithmeticException: / by zero
-//		at com.rays.trycatch.TryWithMultiCatch.main(TryWithMultiCatch.java:12)
+//java.lang.ArithmeticException: / by zero
+//finally
