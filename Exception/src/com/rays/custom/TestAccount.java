@@ -17,3 +17,7 @@ public class TestAccount {
 		}
 	}
 }
+
+//Output:
+//	Balance After Deposite = 1500.0
+//	com.rays.custom.InsuficientBalance: Insuficient Fund in Your Bank Account

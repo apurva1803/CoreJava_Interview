@@ -17,3 +17,8 @@ public class TestLoginException {
 		}
 	}
 }
+
+//Output:
+//	Valid User Nahi Hee Bhai tu
+//	com.rays.custom.LoginException: Valid User Nahi Hee Bhai tu
+//		at com.rays.custom.TestLoginException.main(TestLoginException.java:12)
