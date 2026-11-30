@@ -26,13 +26,14 @@ public class CollectionMethods {
 		System.out.println("size: " + c.size());
 		System.out.println("contains: " +c.contains(10));
 		
-		System.out.println( c);
+		System.out.println(c);
 		
 		System.out.println("--------------------------------");
 		
 		System.out.println("contains all: " + c.containsAll(c));
 		System.out.println(c.isEmpty());
 		System.out.println("Remove 10: "+ c.remove(10));
+		
 		
 		System.out.println("--------------------------------");
 		
