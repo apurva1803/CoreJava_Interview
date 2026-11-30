@@ -28,6 +28,14 @@ public class CollectionMethods {
 		
 		System.out.println(c);
 		
+		Collection c1 = new ArrayList();
+		
+		c1.add(10);
+		c1.add(20);
+		
+		c.retainAll(c1);
+		System.out.println("After retainAll : " + c);
+		
 		System.out.println("--------------------------------");
 		
 		System.out.println("contains all: " + c.containsAll(c));
@@ -56,13 +64,15 @@ public class CollectionMethods {
 //	size: 10
 //	contains: true
 //	[10, 20, 30, 40, 50, 10, 20, 30, 40, 50]
+//	After retainAll : [10, 20, 10, 20]
 //	--------------------------------
 //	contains all: true
 //	false
 //	Remove 10: true
 //	--------------------------------
-//	[20, 30, 40, 50, 10, 20, 30, 40, 50]
+//	[20, 10, 20]
 //	removeall: true
 //	[]
+
 
 	
