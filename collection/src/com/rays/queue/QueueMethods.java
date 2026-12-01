@@ -27,3 +27,12 @@ public class QueueMethods {
 //poll() → Queue ka pehla element return karke remove kar deta hai.
 //remove() → Queue ka pehla element remove karta hai, aur agar queue empty ho to Exception deta hai.
 //element() → Queue ka pehla element return karta hai, lekin remove nahi karta; agar queue empty ho to Exception deta hai.
+
+//Output:
+//	[A, B, C]
+//	Peek: A
+//	Poll: A
+//	[B, C]
+//	Remove: B
+//	[C]
+//	Element: C
