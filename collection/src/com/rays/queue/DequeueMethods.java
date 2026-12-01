@@ -28,3 +28,12 @@ public class DequeueMethods {
 //offerFirst()→ Queue ke starting me element add karta hai.
 //offerLast() → Queue ke end me element add karta hai.
 //pollFirst() → Queue ka pehla element remove karke return karta hai.
+
+//Output:
+//	[10, 20, 30, 40, 50]
+//	OfferFirst: true
+//	[10, 10, 20, 30, 40, 50]
+//	OfferLast: true
+//	[10, 10, 20, 30, 40, 50, 50]
+//	Poll First: 10
+//	[10, 20, 30, 40, 50, 50]
