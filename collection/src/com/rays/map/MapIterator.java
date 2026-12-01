@@ -21,9 +21,10 @@ public class MapIterator {
 
 		}
 
-		System.out.println("-----------------------");
 		
 		System.out.println(m);
+		
+		System.out.println("-----------------------");
 
 		for (Object o : m.values()) {
 
