@@ -29,7 +29,9 @@ public class Employee {
 
 		Employee e = (Employee) obj;
 
-		boolean b = this.id == e.id && this.name.equals(e.name) && this.salary == e.salary;
+		boolean b = this.id == e.id
+	            && this.name.equals(e.name)
+	            && this.salary == e.salary;
 
 		return b;
 
