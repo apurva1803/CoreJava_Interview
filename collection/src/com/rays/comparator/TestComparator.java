@@ -16,7 +16,7 @@ public class TestComparator {
 		list.add(new Employee(402, "A", 5000));
 		
 		
-		EmployeeShortByIdName byIdName = new EmployeeShortByIdName();
+		EmployeeSortByIdName byIdName = new EmployeeSortByIdName();
 		  
 		Collections.sort(list, byIdName);
 		  
@@ -29,7 +29,7 @@ public class TestComparator {
 		 
 		 
 		
-		 EmployeeShortByName byName = new EmployeeShortByName();
+		 EmployeeSortByName byName = new EmployeeSortByName();
 		  
 		 Collections.sort(list, byName);
 		  
@@ -41,7 +41,7 @@ public class TestComparator {
 		System.out.println("----------------");
 		 
 
-		EmployeeShortByIdNameSalary id = new EmployeeShortByIdNameSalary();
+		EmployeeSortByIdNameSalary id = new EmployeeSortByIdNameSalary();
 
 		Collections.sort(list, id);
 

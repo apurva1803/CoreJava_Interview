@@ -2,7 +2,7 @@ package com.rays.comparator;
 
 import java.util.Comparator;
 
-public class EmployeeShortByIdName implements Comparator<Employee> {
+public class EmployeeSortByIdName implements Comparator<Employee> {
 
 	@Override
 	public int compare(Employee e1, Employee e2) {
