@@ -11,7 +11,9 @@ public class EmployeeSortByIdNameSalary implements Comparator<Employee>{
 			return e1.getSalary() - e2.getSalary();
 
 		} else if (e1.getSalary() == e2.getSalary()) {
+			
 			return e1.getName().compareTo(e2.getName());
+			
 		}
 		return e1.getId() - e2.getId();
 
