@@ -30,3 +30,7 @@ public class TestEmployeeEx {
 	}
 
 }
+
+//Output:
+//	Object Serializable Successfully
+//	1 = Apurva
