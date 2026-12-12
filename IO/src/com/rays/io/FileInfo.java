@@ -29,3 +29,13 @@ public class FileInfo {
 		}
 	}
 }
+
+//Output:
+//	Name : Doc.txt
+//	Path : /Users/apurvaraut/Desktop/Image/Doc.txt
+//	Writable : true
+//	Readable : true
+//	Is File : true
+//	Is Dir : false
+//	Modified Date : Sat Dec 12 12:09:49 IST 2026
+//	22
