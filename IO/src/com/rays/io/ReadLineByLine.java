@@ -8,15 +8,22 @@ public class ReadLineByLine {
 
 	public static void main(String[] args) throws IOException {
 
-		BufferedReader reader = new BufferedReader(new InputStreamReader(System.in));
+		BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
 
-		String line = reader.readLine();
+		String line ;
+		
+		System.out.println("Enter lines (type exit to stop):");
 
-		while (line != null) {
+		while ((line = br.readLine()) != null) {
+			
+			if (line.equalsIgnoreCase("exit")) {
+                break;
+            }
+			
 			System.out.println(line);
-			line = reader.readLine();
+			
 		}
-		reader.close();
+		br.close();
 
 	}
 }
