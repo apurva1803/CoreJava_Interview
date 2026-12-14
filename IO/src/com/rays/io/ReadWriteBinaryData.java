@@ -11,15 +11,15 @@ public class ReadWriteBinaryData {
 
 		FileOutputStream out = new FileOutputStream("/Users/apurvaraut/Desktop/Image/profilecopy.jpeg");
 
-		int ch = in.read();
+		int ch ;
 
-		while (ch != -1) {
+		while ((ch = in.read()) != -1) {
 
 			System.out.println((char) ch);
 
 			out.write(ch);
 
-			ch = in.read();
+			
 		}
 		in.close();
 		out.close();

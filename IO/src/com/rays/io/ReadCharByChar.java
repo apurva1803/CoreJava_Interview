@@ -8,23 +8,22 @@ public class ReadCharByChar {
 
 	public static void main(String[] args) throws IOException {
 
-		FileReader file = new FileReader("/Users/apurvaraut/Desktop/Image/Doc.txt");
+		FileReader fr = new FileReader("/Users/apurvaraut/Desktop/Image/Doc.txt");
 
-		FileWriter wfile = new FileWriter("/Users/apurvaraut/Desktop/Image/Copy.txt");
+		FileWriter fw = new FileWriter("/Users/apurvaraut/Desktop/Image/Copy.txt");
 
-		int ch = file.read();
+		int ch;
 
-		while (ch != -1) {
+		while ((ch = fr.read()) != -1) {
 
 			System.out.println((char) ch);
 
-			wfile.write(ch);
-
-			ch = file.read();
+			fw.write(ch);
+			
 		}
 
-		wfile.close();
-		file.close();
+		fw.close();
+		fr.close();
 
 		System.out.println("File copied successfully.");
 	}

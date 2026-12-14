@@ -14,19 +14,19 @@ public class ReadWriteValidEmail {
 
 		BufferedWriter bw = new BufferedWriter(new FileWriter("/Users/apurvaraut/Desktop/Image/CopyEmail.txt"));
 
-		String email = br.readLine();
+		String email;
 
-		while (email != null) {
+		while ((email = br.readLine()) != null) {
+			
 			if (email.matches("^[_A-Za-z0-9-]+(\\.[_A-Za-z0-9-]+)*@[A-Za-z0-9]+(\\.[A-Za-z0-9]+)*(\\.[A-Za-z]{2,})$")) {
+				
 				System.out.println(email);
 
 				bw.write(email);
 				bw.newLine();
 			}
-
-			email = br.readLine();
-
 		}
+		
 		br.close();
 		bw.close();
 

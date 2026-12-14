@@ -10,9 +10,7 @@ public class TestSplitFile2Line {
 
 	public static void main(String[] args) throws Exception {
 
-		File file = new File("/Users/apurvaraut/Desktop/Image/Doc.txt");
-
-		BufferedReader br = new BufferedReader(new FileReader(file));
+		BufferedReader br = new BufferedReader(new FileReader("/Users/apurvaraut/Desktop/Image/Doc.txt"));
 
 		int fileNo = 1;
 
@@ -20,7 +18,7 @@ public class TestSplitFile2Line {
 
 		while (line != null) {
 
-			System.out.println("Create file" + fileNo);
+			System.out.println("Create file: " + fileNo);
 			
 			BufferedWriter bw = new BufferedWriter(new FileWriter("/Users/apurvaraut/Desktop/Image/Split" + fileNo + ".txt"));
 
@@ -39,10 +37,7 @@ public class TestSplitFile2Line {
 
 			}
 			
-			
 			fileNo++;
-			
-			
 
 			bw.close();	
 			
