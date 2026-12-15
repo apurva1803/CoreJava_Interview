@@ -5,7 +5,7 @@ import java.io.Serializable;
 public class Account implements Serializable {
 
 	String name;
-	int balance;
+	public transient int balance;
 
 	public Account(String name, int balance) {
 		this.name = name;
