@@ -9,7 +9,7 @@ public class TestDaemonThread {
 		t1.setDaemon(true);
 		t1.start();
 
-		for (int i = 1; i <= 3; i++) {
+		for (int i = 1; i <= 5; i++) {
 
 			try {
 				
@@ -23,3 +23,12 @@ public class TestDaemonThread {
 		}
 	}
 }
+
+//Output:
+//	1 main Thread
+//	Daemon Thread
+//	2 main Thread
+//	3 main Thread
+//	Daemon Thread
+//	4 main Thread
+//	5 main Thread
