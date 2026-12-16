@@ -4,16 +4,15 @@ public class Racing extends Thread {
 
 	String name = null;
 
-	Account acc ;
-	
-	public Racing(String name, Account acc) {
-        this.name = name;
-        this.acc = acc;
-    }
+	public static Account acc = new Account();
+
+	public Racing(String name) {
+		this.name = name;
+	}
 
 	@Override
 	public void run() {
-		for (int i = 1; i <= 3; i++) {
+		for (int i = 1; i <= 5; i++) {
 			acc.deposit(name, 1000);
 		}
 	}
