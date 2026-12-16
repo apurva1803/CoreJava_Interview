@@ -4,9 +4,11 @@ public class TestRacing {
 
 	public static void main(String[] args) {
 
-		Racing t1 = new Racing("Apurva");
+		Account acc = new Account();
 
-		Racing t2 = new Racing("Ameya");
+        Racing t1 = new Racing("Apurva", acc);
+
+        Racing t2 = new Racing("Ameya", acc);
 
 		t1.start();
 		t2.start();
