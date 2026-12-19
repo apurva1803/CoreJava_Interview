@@ -19,6 +19,7 @@ public class TCPServer {
 		System.out.println("server wait for client");
 
 		Socket client = server.accept();
+		
 		System.out.println("client connection");
 
 		DataInputStream in = new DataInputStream(client.getInputStream());
@@ -28,6 +29,8 @@ public class TCPServer {
 		out.writeBytes("Hello clients\n");
 
 		String s = in.readLine();
+		
+		System.out.println(s);
 
 		server.close();
 		client.close();
